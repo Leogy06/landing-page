@@ -3,7 +3,7 @@ import React from "react";
 
 const PostsPage = () => {
   return (
-    <div>
+    <div className=" container py-10 mx-auto space-y-6">
       <IndexPage />
     </div>
   );

@@ -12,6 +12,7 @@ import CTA from "@/components/CTA";
 const HomePage: React.FC = () => {
   return (
     <>
+    
       <Hero />
       <Logos />
       <Container>
