@@ -20,23 +20,21 @@ const HomePage: React.FC = () => {
         <Section
           id="pricing"
           title="Pricing"
-          description="Simple, transparent pricing. No surprises."
-        >
+          description="Simple, transparent pricing. No surprises.">
           <Pricing />
         </Section>
 
         <Section
           id="testimonials"
           title="What Our Clients Say"
-          description="Hear from those who have partnered with us."
-        >
+          description="Hear from those who have partnered with us.">
           <Testimonials />
         </Section>
 
         <FAQ />
 
         <Stats />
-        
+
         <CTA />
       </Container>
     </>
