@@ -1,15 +1,14 @@
 import React from "react";
 import Image from "next/image";
 
-import AppStoreButton from "./AppStoreButton";
-import PlayStoreButton from "./PlayStoreButton";
-
-import { heroDetails } from "@/data/hero";
 import { getHero } from "@/lib/sanity/hero";
 import BookNowButton from "./BookNowButton";
+import { urlFor } from "@/sanity/client";
 
 const Hero: React.FC = async () => {
   const hero = await getHero();
+
+  console.log(hero.image.asset._ref);
 
   return (
     <section
@@ -27,18 +26,17 @@ const Hero: React.FC = async () => {
         </h1>
         <p className="mt-4 text-foreground max-w-lg mx-auto">{hero.badge}</p>
         <div className="mt-6 flex flex-col sm:flex-row items-center sm:gap-4 w-fit mx-auto">
-          <BookNowButton />
+          <BookNowButton text={hero.ctaText} />
         </div>
         <Image
-          src={hero.image}
-          width={384}
-          height={340}
+          src={urlFor(hero.image)}
+          width={552} // 276 * 2
+          height={366} // 183 * 2
           quality={100}
-          sizes="(max-width: 768px) 100vw, 384px"
           priority={true}
           unoptimized={true}
           alt="app mockup"
-          className="relative mt-12 md:mt-16 mx-auto z-10"
+          className="relative mt-12 mb-4 md:mt-16 mx-auto z-10 rounded-xl shadow-xl"
         />
       </div>
     </section>
