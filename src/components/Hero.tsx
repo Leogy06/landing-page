@@ -30,7 +30,7 @@ const Hero: React.FC = async () => {
           <BookNowButton />
         </div>
         <Image
-          src={heroDetails.centerImageSrc}
+          src={hero.image}
           width={384}
           height={340}
           quality={100}

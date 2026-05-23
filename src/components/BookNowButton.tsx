@@ -27,6 +27,7 @@ const BookNowButton = () => {
           />
         </svg>
       </a>
+      
     </div>
   );
 };
